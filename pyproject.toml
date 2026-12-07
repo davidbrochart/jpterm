@@ -50,12 +50,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-anyshell = ["anyshell[anytext] >=0.6.0,<0.7"]
+anyshell = ["anyshell[anytext] >=0.6.0,<0.8"]
 
 [dependency-groups]
 test = [
     "pytest",
-    "anyshell[anytext] >=0.6.0,<0.7",
+    "anyshell[anytext] >=0.6.0,<0.8",
     "trio>=0.31",
     "jupyverse[jupyterlab,noauth,collaboration]",
 ]
